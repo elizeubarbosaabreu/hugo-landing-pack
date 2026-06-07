@@ -1,0 +1,12 @@
+name = "landing-coffee"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Página acolhedora para cafeterias com cardápio, ambiente e localização."
+homepage = "https://github.com/seuusuario/landing-coffee"
+tags = ["cafe", "cafeteria", "coffee", "gastronomia"]
+features = ["cardapio", "ambiente", "eventos", "localizacao"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

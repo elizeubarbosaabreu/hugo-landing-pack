@@ -1,0 +1,12 @@
+name = "landing-security"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Página para empresas de segurança patrimonial com serviços e monitoramento."
+homepage = "https://github.com/seuusuario/landing-security"
+tags = ["seguranca", "vigilancia", "monitoramento", "protecao"]
+features = ["servicos", "monitoramento", "clientes", "orcamento"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

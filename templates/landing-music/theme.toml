@@ -1,0 +1,12 @@
+name = "landing-music"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Página para músicos e bandas com discografia, shows e streaming."
+homepage = "https://github.com/seuusuario/landing-music"
+tags = ["musica", "banda", "artista", "show"]
+features = ["discografia", "shows", "streaming", "contato"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

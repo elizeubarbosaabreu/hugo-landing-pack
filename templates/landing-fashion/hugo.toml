@@ -1,0 +1,12 @@
+baseURL = 'https://seudominio.com/'
+languageCode = 'pt-BR'
+title = 'Landing Moda'
+
+[params]
+  author = 'Seu Nome'
+  description = 'Template para marcas de moda e brechós com coleções e lookbook.'
+  heroTitle = 'Sua mensagem principal aqui'
+  heroSubtitle = 'Uma descrição convincente do seu produto ou serviço'
+  phone = '(11) 99999-8888'
+  email = 'contato@seudominio.com'
+  address = 'São Paulo, SP'

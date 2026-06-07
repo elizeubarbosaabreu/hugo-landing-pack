@@ -1,0 +1,12 @@
+name = "landing-webinar"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Página de inscrição para webinars e lives com contagem regressiva e formulário."
+homepage = "https://github.com/seuusuario/landing-webinar"
+tags = ["webinar", "live", "online", "evento-digital"]
+features = ["contagem", "formulario", "temas", "palestrante"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

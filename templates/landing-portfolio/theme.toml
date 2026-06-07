@@ -1,0 +1,12 @@
+name = "landing-portfolio"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Portfólio profissional para designers, desenvolvedores e criativos com grid de projetos."
+homepage = "https://github.com/seuusuario/landing-portfolio"
+tags = ["portfolio", "designer", "dev", "criativo"]
+features = ["projetos", "grid", "sobre", "contato"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

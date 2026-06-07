@@ -1,0 +1,12 @@
+name = "landing-newsletter"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Página de captura para newsletter com arquivo de edições e formulário simples."
+homepage = "https://github.com/seuusuario/landing-newsletter"
+tags = ["newsletter", "email", "conteudo", "subscricao"]
+features = ["formulario", "edicoes", "depoimentos", "beneficios"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

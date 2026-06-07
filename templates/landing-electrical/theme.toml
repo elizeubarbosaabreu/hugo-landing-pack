@@ -1,0 +1,12 @@
+name = "landing-electrical"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Template para eletricistas e serviços elétricos com serviços e orçamento."
+homepage = "https://github.com/seuusuario/landing-electrical"
+tags = ["eletricista", "eletrica", "servicos", "reparos"]
+features = ["servicos", "orcamento", "depoimentos", "contato"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

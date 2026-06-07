@@ -1,0 +1,12 @@
+name = "landing-saas"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Template de alta conversão para SaaS, startups e produtos digitais com seção de features, depoimentos e CTA."
+homepage = "https://github.com/seuusuario/landing-saas"
+tags = ["saas", "startup", "produto-digital", "conversao"]
+features = ["features", "depoimentos", "cta", "hero-com-imagem"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

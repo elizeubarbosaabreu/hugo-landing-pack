@@ -1,0 +1,12 @@
+baseURL = 'https://seudominio.com/'
+languageCode = 'pt-BR'
+title = 'Landing Viagem'
+
+[params]
+  author = 'Seu Nome'
+  description = 'Template para agências de viagem com destinos, pacotes e depoimentos.'
+  heroTitle = 'Sua mensagem principal aqui'
+  heroSubtitle = 'Uma descrição convincente do seu produto ou serviço'
+  phone = '(11) 99999-8888'
+  email = 'contato@seudominio.com'
+  address = 'São Paulo, SP'

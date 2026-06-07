@@ -1,0 +1,12 @@
+name = "landing-creator"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Página para criadores de conteúdo digital com links, produtos e redes sociais."
+homepage = "https://github.com/seuusuario/landing-creator"
+tags = ["criador", "conteudo", "digital", "influencer"]
+features = ["links", "produtos", "redes", "sobre"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

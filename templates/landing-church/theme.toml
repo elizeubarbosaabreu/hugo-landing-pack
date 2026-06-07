@@ -1,0 +1,12 @@
+name = "landing-church"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Template para igrejas e ministérios com programação, sermões e doações."
+homepage = "https://github.com/seuusuario/landing-church"
+tags = ["igreja", "ministerio", "religiao", "comunidade"]
+features = ["programacao", "sermoes", "eventos", "doacao"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

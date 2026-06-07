@@ -1,0 +1,12 @@
+name = "landing-realestate"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Template para imobiliárias e corretores com vitrine de imóveis em destaque."
+homepage = "https://github.com/seuusuario/landing-realestate"
+tags = ["imobiliaria", "corretor", "imoveis", "vendas"]
+features = ["imoveis", "destaques", "contato", "busca"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

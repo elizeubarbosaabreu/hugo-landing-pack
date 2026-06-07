@@ -1,0 +1,12 @@
+baseURL = 'https://seudominio.com/'
+languageCode = 'pt-BR'
+title = 'Landing Curso'
+
+[params]
+  author = 'Seu Nome'
+  description = 'Página de vendas para cursos online, mentorias e programas educacionais.'
+  heroTitle = 'Sua mensagem principal aqui'
+  heroSubtitle = 'Uma descrição convincente do seu produto ou serviço'
+  phone = '(11) 99999-8888'
+  email = 'contato@seudominio.com'
+  address = 'São Paulo, SP'

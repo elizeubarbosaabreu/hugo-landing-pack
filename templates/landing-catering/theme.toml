@@ -1,0 +1,12 @@
+name = "landing-catering"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Template para serviços de buffet e catering com cardápios e contratação."
+homepage = "https://github.com/seuusuario/landing-catering"
+tags = ["buffet", "catering", "eventos", "gastronomia"]
+features = ["cardapios", "eventos", "galeria", "orcamento"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

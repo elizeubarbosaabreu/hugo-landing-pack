@@ -1,0 +1,12 @@
+baseURL = 'https://seudominio.com/'
+languageCode = 'pt-BR'
+title = 'Landing Portfolio'
+
+[params]
+  author = 'Seu Nome'
+  description = 'Portfólio profissional para designers, desenvolvedores e criativos com grid de projetos.'
+  heroTitle = 'Sua mensagem principal aqui'
+  heroSubtitle = 'Uma descrição convincente do seu produto ou serviço'
+  phone = '(11) 99999-8888'
+  email = 'contato@seudominio.com'
+  address = 'São Paulo, SP'

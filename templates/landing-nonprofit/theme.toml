@@ -1,0 +1,12 @@
+name = "landing-nonprofit"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Template para organizações sem fins lucrativos com causas, doações e voluntariado."
+homepage = "https://github.com/seuusuario/landing-nonprofit"
+tags = ["ong", "ong", "causa-social", "doacao"]
+features = ["causa", "impacto", "doacao", "voluntarios"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

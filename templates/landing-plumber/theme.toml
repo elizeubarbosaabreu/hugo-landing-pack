@@ -1,0 +1,12 @@
+name = "landing-plumber"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Página para encanadores e serviços hidráulicos com soluções e orçamento."
+homepage = "https://github.com/seuusuario/landing-plumber"
+tags = ["encanador", "hidraulica", "servicos", "reparos"]
+features = ["servicos", "solucoes", "depoimentos", "contato"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

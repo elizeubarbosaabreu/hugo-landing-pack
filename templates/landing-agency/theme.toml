@@ -1,0 +1,12 @@
+name = "landing-agency"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Template para agências digitais com cases, serviços e proposta comercial."
+homepage = "https://github.com/seuusuario/landing-agency"
+tags = ["agencia", "marketing", "digital", "publicidade"]
+features = ["cases", "servicos", "equipe", "contato"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

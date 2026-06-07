@@ -1,0 +1,12 @@
+name = "landing-dentist"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Página profissional para dentistas e clínicas odontológicas com serviços e agendamento."
+homepage = "https://github.com/seuusuario/landing-dentist"
+tags = ["dentista", "odontologia", "clinica", "saude"]
+features = ["servicos", "equipe", "agendamento", "depoimentos"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

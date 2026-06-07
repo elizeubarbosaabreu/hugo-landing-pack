@@ -1,0 +1,12 @@
+name = "landing-ecommerce"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Página de lançamento de produto com vitrine, ofertas e chamada para compra."
+homepage = "https://github.com/seuusuario/landing-ecommerce"
+tags = ["ecommerce", "loja", "produto", "vendas"]
+features = ["produto", "ofertas", "depoimentos", "garantia"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

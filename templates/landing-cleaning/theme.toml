@@ -1,0 +1,12 @@
+name = "landing-cleaning"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Template para empresas de limpeza e dedetizadora com serviços e orçamento."
+homepage = "https://github.com/seuusuario/landing-cleaning"
+tags = ["limpeza", "dedetizadora", "servicos", "higienizacao"]
+features = ["servicos", "pacotes", "depoimentos", "orcamento"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

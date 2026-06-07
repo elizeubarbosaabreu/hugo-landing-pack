@@ -1,0 +1,12 @@
+name = "landing-beauty"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Template para salões de beleza e estética com serviços e agendamento."
+homepage = "https://github.com/seuusuario/landing-beauty"
+tags = ["beleza", "estetica", "salao", "cuidados"]
+features = ["servicos", "galeria", "agendamento", "produtos"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

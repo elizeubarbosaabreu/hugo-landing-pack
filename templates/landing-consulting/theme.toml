@@ -1,0 +1,12 @@
+name = "landing-consulting"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Página profissional para consultores com serviços, cases e agendamento."
+homepage = "https://github.com/seuusuario/landing-consulting"
+tags = ["consultoria", "negocios", "profissional", "servicos"]
+features = ["servicos", "cases", "agendamento", "depoimentos"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

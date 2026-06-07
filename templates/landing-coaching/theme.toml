@@ -1,0 +1,12 @@
+name = "landing-coaching"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Página para coaches com sessões, depoimentos e agendamento online."
+homepage = "https://github.com/seuusuario/landing-coaching"
+tags = ["coaching", "desenvolvimento", "pessoal", "sessoes"]
+features = ["sessoes", "depoimentos", "agendamento", "ebook"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

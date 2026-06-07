@@ -1,0 +1,12 @@
+name = "landing-barber"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Template para barbearias com serviços, galeria de cortes e agendamento online."
+homepage = "https://github.com/seuusuario/landing-barber"
+tags = ["barbearia", "barbeiro", "cabelo", "estilo"]
+features = ["servicos", "galeria", "agendamento", "localizacao"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

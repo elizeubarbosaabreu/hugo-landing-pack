@@ -1,0 +1,12 @@
+name = "landing-event"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Página para conferências, workshops e eventos com contagem regressiva e programação."
+homepage = "https://github.com/seuusuario/landing-event"
+tags = ["evento", "conferencia", "workshop", "agenda"]
+features = ["contagem", "programacao", "palestrantes", "ingressos"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

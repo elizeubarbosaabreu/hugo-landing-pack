@@ -1,0 +1,12 @@
+name = "landing-app"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Página de lançamento para aplicativo mobile com previews, download e avaliações."
+homepage = "https://github.com/seuusuario/landing-app"
+tags = ["app", "mobile", "aplicativo", "download"]
+features = ["screenshots", "download", "avaliacoes", "recursos"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

@@ -1,0 +1,12 @@
+name = "landing-travel"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Template para agências de viagem com destinos, pacotes e depoimentos."
+homepage = "https://github.com/seuusuario/landing-travel"
+tags = ["viagem", "turismo", "destinos", "pacotes"]
+features = ["destinos", "pacotes", "galeria", "contato"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

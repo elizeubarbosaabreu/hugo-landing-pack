@@ -1,0 +1,12 @@
+name = "landing-mechanic"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Página para oficinas mecânicas com serviços, diagnóstico e agendamento."
+homepage = "https://github.com/seuusuario/landing-mechanic"
+tags = ["mecanica", "oficina", "automotivo", "reparos"]
+features = ["servicos", "diagnostico", "depoimentos", "agendamento"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

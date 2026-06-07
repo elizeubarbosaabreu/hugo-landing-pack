@@ -1,0 +1,12 @@
+name = "landing-freelancer"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Página pessoal para freelancers com serviços, portfólio e contato direto."
+homepage = "https://github.com/seuusuario/landing-freelancer"
+tags = ["freelancer", "profissional", "servicos", "portfolio"]
+features = ["servicos", "portfolio", "depoimentos", "orcamento"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

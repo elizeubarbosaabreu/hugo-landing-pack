@@ -1,0 +1,52 @@
+{{ define "main" }}
+<section class="nav">
+  <div class="container">
+    <a href="/" class="nav-logo">{{ .Site.Title }}</a>
+    <div class="nav-links">
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#contato">Contato</a>
+    </div>
+  </div>
+</section>
+
+<section class="hero-overlay">
+  <div class="hero-overlay-content">
+    <h1>{{ .Site.Params.heroTitle | default "Bem-vindo(a)" }}</h1>
+    <p>Template para restaurantes, bares e chefs com cardápio, reservas e contato.</p>
+    <a href="#servicos" class="btn">Conheça Nossos Serviços</a>
+  </div>
+</section>
+
+<section id="servicos" class="section" style="background:rgba(0,0,0,0.2);">
+  <div class="container">
+    <h2 class="section-title">Nossos Serviços</h2>
+    <p class="section-subtitle">Soluções completas para você alcançar seus objetivos</p>
+    <div class="cards-grid">
+      {{ range .Site.Params.services | default (slice (dict "icon" "fas fa-star" "title" "Qualidade" "text" "Serviço com excelência e padrão de qualidade internacional.") (dict "icon" "fas fa-clock" "title" "Agilidade" "text" "Entregas rápidas sem comprometer a qualidade.") (dict "icon" "fas fa-headset" "title" "Suporte" "text" "Suporte dedicado 24 horas por dia, 7 dias por semana.")) }}
+      <div class="card">
+        <div class="card-icon"><i class="{{ .icon }}"></i></div>
+        <h3>{{ .title }}</h3>
+        <p>{{ .text }}</p>
+      </div>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="section">
+  <div class="container">
+    <h2 class="section-title">Entre em Contato</h2>
+    <p class="section-subtitle">Solicite seu orçamento sem compromisso</p>
+    <div style="text-align:center;">
+      <a href="https://wa.me/5511999998888" class="btn" style="font-size:1.2rem;padding:20px 50px;">
+        <i class="fab fa-whatsapp"></i> Fale Conosco
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>&copy; {{ now.Format "2006" }} {{ .Site.Title }} — Todos os direitos reservados.</p>
+</footer>
+{{ end }}

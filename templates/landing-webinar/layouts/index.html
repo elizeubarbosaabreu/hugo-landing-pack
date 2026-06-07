@@ -1,0 +1,78 @@
+{{ define "main" }}
+<section class="nav">
+  <div class="container">
+    <a href="/" class="nav-logo">{{ .Site.Title }}</a>
+    <div class="nav-links">
+      <a href="#programacao">Programação</a>
+      <a href="#inscricao">Inscrição</a>
+    </div>
+  </div>
+</section>
+
+<section class="countdown-hero container">
+  <div style="width:100%;">
+    <h1>{{ .Site.Params.heroTitle | default "Grande Evento" }}</h1>
+    <p>Página de inscrição para webinars e lives com contagem regressiva e formulário.</p>
+    <div class="countdown-grid">
+      <div class="countdown-item">
+        <div class="countdown-number">15</div>
+        <div class="countdown-label">Dias</div>
+      </div>
+      <div class="countdown-item">
+        <div class="countdown-number">08</div>
+        <div class="countdown-label">Horas</div>
+      </div>
+      <div class="countdown-item">
+        <div class="countdown-number">32</div>
+        <div class="countdown-label">Minutos</div>
+      </div>
+    </div>
+    <a href="#inscricao" class="btn">Garanta Sua Vaga</a>
+    <div class="event-details">
+      <div class="event-detail-item">
+        <i class="fas fa-calendar"></i>
+        <h3>Data</h3>
+        <p>15 de Dezembro de 2025</p>
+      </div>
+      <div class="event-detail-item">
+        <i class="fas fa-map-marker-alt"></i>
+        <h3>Local</h3>
+        <p>Auditório Principal</p>
+      </div>
+      <div class="event-detail-item">
+        <i class="fas fa-users"></i>
+        <h3>Vagas</h3>
+        <p>200 lugares</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="programacao" class="section" style="background:rgba(0,0,0,0.2);">
+  <div class="container">
+    <h2 class="section-title">Programação</h2>
+    <p class="section-subtitle">Confira a grade do evento</p>
+    <div class="cards-grid">
+      {{ range .Site.Params.schedule | default (slice (dict "time" "09:00" "title" "Abertura" "text" "Cerimônia de abertura com convidados especiais.") (dict "time" "10:30" "title" "Palestra Principal" "text" "Tema central do evento com especialista renomado.") (dict "time" "14:00" "title" "Workshop Prático" "text" "Mão na massa com atividades interativas.")) }}
+      <div class="card" style="text-align:center;">
+        <div style="font-size:2rem;font-weight:700;color:#FF6B6B;margin-bottom:8px;">{{ .time }}</div>
+        <h3>{{ .title }}</h3>
+        <p>{{ .text }}</p>
+      </div>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<section id="inscricao" class="section">
+  <div class="container" style="text-align:center;">
+    <h2 class="section-title">Garanta Sua Vaga</h2>
+    <p class="section-subtitle">Não perca essa oportunidade única</p>
+    <a href="#" class="btn" style="font-size:1.2rem;padding:20px 50px;">Inscreva-se Agora</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>&copy; {{ now.Format "2006" }} {{ .Site.Title }}</p>
+</footer>
+{{ end }}

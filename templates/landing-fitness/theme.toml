@@ -1,0 +1,12 @@
+name = "landing-fitness"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Template para personal trainer, academia e crossfit com planos e resultados."
+homepage = "https://github.com/seuusuario/landing-fitness"
+tags = ["fitness", "academia", "personal", "saude"]
+features = ["planos", "resultados", "horarios", "contato"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

@@ -1,0 +1,12 @@
+name = "landing-car-wash"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Template para lava-jato e serviços automotivos com pacotes e agendamento."
+homepage = "https://github.com/seuusuario/landing-car-wash"
+tags = ["automotivo", "lava-jato", "carro", "servicos"]
+features = ["pacotes", "servicos", "galeria", "agendamento"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

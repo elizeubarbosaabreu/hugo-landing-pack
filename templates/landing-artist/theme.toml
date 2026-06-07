@@ -1,0 +1,12 @@
+name = "landing-artist"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Página para artistas plásticos com galeria de obras e exposições."
+homepage = "https://github.com/seuusuario/landing-artist"
+tags = ["arte", "artista", "galeria", "exposicao"]
+features = ["obras", "exposicoes", "sobre", "contato"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

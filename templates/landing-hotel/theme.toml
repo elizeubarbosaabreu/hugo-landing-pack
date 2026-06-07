@@ -1,0 +1,12 @@
+name = "landing-hotel"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Página para hotéis e pousadas com quartos, galeria e reservas."
+homepage = "https://github.com/seuusuario/landing-hotel"
+tags = ["hotel", "pousada", "hospedagem", "turismo"]
+features = ["quartos", "galeria", "reservas", "localizacao"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

@@ -1,0 +1,12 @@
+name = "landing-therapist"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Página para psicólogos e terapeutas com abordagens, sessões e agendamento."
+homepage = "https://github.com/seuusuario/landing-therapist"
+tags = ["terapia", "psicologia", "saude-mental", "bem-estar"]
+features = ["abordagens", "sessoes", "sobre", "contato"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

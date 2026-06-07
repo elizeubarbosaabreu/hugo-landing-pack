@@ -1,0 +1,12 @@
+name = "landing-course"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Página de vendas para cursos online, mentorias e programas educacionais."
+homepage = "https://github.com/seuusuario/landing-course"
+tags = ["curso", "educacao", "mentoria", "online"]
+features = ["curriculo", "instrutor", "depoimentos", "matricula"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

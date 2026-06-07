@@ -1,0 +1,12 @@
+name = "landing-tech-startup"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Template moderno para startups de tecnologia com pitch, métricas e investidores."
+homepage = "https://github.com/seuusuario/landing-tech-startup"
+tags = ["startup", "tecnologia", "tech", "inovacao"]
+features = ["pitch", "metricas", "equipe", "investidores"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

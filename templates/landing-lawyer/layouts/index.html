@@ -1,0 +1,64 @@
+{{ define "main" }}
+<section class="nav">
+  <div class="container">
+    <a href="/" class="nav-logo">{{ .Site.Title }}</a>
+    <div class="nav-links">
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#contato">Contato</a>
+    </div>
+  </div>
+</section>
+
+<section class="hero-full">
+  <div class="hero-full-content">
+    <h1>{{ .Site.Params.heroTitle | default "Excelência em resultados" }}</h1>
+    <p>Página séria e profissional para advogados e escritórios de advocacia.</p>
+    <a href="#servicos" class="btn">Conheça Mais</a>
+    <div class="stats-row">
+      <div class="stat-item">
+        <div class="stat-number">500+</div>
+        <div class="stat-label">Clientes Atendidos</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">98%</div>
+        <div class="stat-label">Satisfação</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">12+</div>
+        <div class="stat-label">Anos de Experiência</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="servicos" class="section" style="background:rgba(0,0,0,0.2);">
+  <div class="container">
+    <h2 class="section-title">Serviços</h2>
+    <p class="section-subtitle">Soluções completas para você</p>
+    <div class="cards-grid">
+      {{ range .Site.Params.services | default (slice (dict "icon" "fas fa-cog" "title" "Serviço 1" "text" "Descrição completa do serviço oferecido.") (dict "icon" "fas fa-chart-line" "title" "Serviço 2" "text" "Descrição completa do serviço oferecido.") (dict "icon" "fas fa-users" "title" "Serviço 3" "text" "Descrição completa do serviço oferecido.")) }}
+      <div class="card">
+        <div class="card-icon"><i class="{{ .icon }}"></i></div>
+        <h3>{{ .title }}</h3>
+        <p>{{ .text }}</p>
+      </div>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="section">
+  <div class="container" style="text-align:center;">
+    <h2 class="section-title">Entre em Contato</h2>
+    <p class="section-subtitle">Vamos conversar sobre seu projeto</p>
+    <a href="https://wa.me/5511999998888" class="btn" style="font-size:1.2rem;padding:20px 50px;">
+      <i class="fab fa-whatsapp"></i> Fale Conosco
+    </a>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>&copy; {{ now.Format "2006" }} {{ .Site.Title }} — Todos os direitos reservados.</p>
+</footer>
+{{ end }}

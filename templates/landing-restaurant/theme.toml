@@ -1,0 +1,12 @@
+name = "landing-restaurant"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Template para restaurantes, bares e chefs com cardápio, reservas e contato."
+homepage = "https://github.com/seuusuario/landing-restaurant"
+tags = ["restaurante", "comida", "chef", "cardapio"]
+features = ["cardapio", "reservas", "galeria", "localizacao"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

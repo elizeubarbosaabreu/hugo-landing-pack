@@ -1,0 +1,12 @@
+name = "landing-yoga"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Página serena para estúdios de yoga e meditação com aulas e horários."
+homepage = "https://github.com/seuusuario/landing-yoga"
+tags = ["yoga", "meditacao", "bem-estar", "mindfulness"]
+features = ["aulas", "horarios", "instrutores", "galeria"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

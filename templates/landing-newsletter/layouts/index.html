@@ -1,0 +1,56 @@
+{{ define "main" }}
+<section class="nav">
+  <div class="container">
+    <a href="/" class="nav-logo">{{ .Site.Title }}</a>
+    <div class="nav-links">
+      <a href="#beneficios">Benefícios</a>
+      <a href="#inscreva">Inscreva-se</a>
+    </div>
+  </div>
+</section>
+
+<section class="split-form container">
+  <div class="form-content">
+    <h1>{{ .Site.Params.heroTitle | default "Material Exclusivo" }}</h1>
+    <p>Página de captura para newsletter com arquivo de edições e formulário simples.</p>
+    <div>
+      <div class="benefit-item"><i class="fas fa-check-circle"></i> Acesso vitalício ao conteúdo</div>
+      <div class="benefit-item"><i class="fas fa-check-circle"></i> Atualizações gratuitas</div>
+      <div class="benefit-item"><i class="fas fa-check-circle"></i> Suporte exclusivo</div>
+    </div>
+  </div>
+  <div class="form-card">
+    <h3>Receba agora</h3>
+    <p>Preencha o formulário para receber o material gratuito</p>
+    <form>
+      <div class="form-group">
+        <input type="text" placeholder="Seu nome" required>
+      </div>
+      <div class="form-group">
+        <input type="email" placeholder="Seu melhor email" required>
+      </div>
+      <button type="submit" class="btn">Quero Receber</button>
+    </form>
+  </div>
+</section>
+
+<section id="beneficios" class="section" style="background:rgba(0,0,0,0.2);">
+  <div class="container">
+    <h2 class="section-title">Benefícios</h2>
+    <p class="section-subtitle">Por que escolher nosso material</p>
+    <div class="cards-grid">
+      {{ range .Site.Params.benefits | default (slice (dict "icon" "fas fa-gem" "title" "Conteúdo Premium" "text" "Material cuidadosamente elaborado por especialistas.") (dict "icon" "fas fa-download" "title" "Download Imediato" "text" "Receba na hora após a confirmação.") (dict "icon" "fas fa-star" "title" "Resultados Comprovados" "text" "Milhares de pessoas já transformaram seus resultados.")) }}
+      <div class="card">
+        <div class="card-icon"><i class="{{ .icon }}"></i></div>
+        <h3>{{ .title }}</h3>
+        <p>{{ .text }}</p>
+      </div>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>&copy; {{ now.Format "2006" }} {{ .Site.Title }} — Todos os direitos reservados.</p>
+</footer>
+{{ end }}

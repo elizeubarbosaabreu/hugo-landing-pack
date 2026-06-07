@@ -1,0 +1,12 @@
+name = "landing-gym"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Template intenso para crossfit e treinamento funcional com planos e resultados."
+homepage = "https://github.com/seuusuario/landing-gym"
+tags = ["crossfit", "treino", "academia", "fitness"]
+features = ["planos", "horarios", "resultados", "contato"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

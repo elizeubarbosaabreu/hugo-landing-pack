@@ -1,0 +1,12 @@
+name = "landing-ebook"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Página de captura para e-book, lead magnet e material gratuito com formulário de email."
+homepage = "https://github.com/seuusuario/landing-ebook"
+tags = ["ebook", "lead-magnet", "email", "captura"]
+features = ["formulario", "beneficios", "depoimentos", "cta"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

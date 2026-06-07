@@ -1,0 +1,12 @@
+name = "landing-nutrition"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Página para nutricionistas com planos alimentares, receitas e agendamento."
+homepage = "https://github.com/seuusuario/landing-nutrition"
+tags = ["nutricao", "alimentacao", "saude", "dieta"]
+features = ["planos", "receitas", "depoimentos", "agendamento"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"

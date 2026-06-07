@@ -1,0 +1,12 @@
+name = "landing-tattoo"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+description = "Template para estúdios de tatuagem com portfólio, artistas e agendamento."
+homepage = "https://github.com/seuusuario/landing-tattoo"
+tags = ["tatuagem", "tattoo", "estudio", "arte"]
+features = ["portfolio", "artistas", "servicos", "agendamento"]
+min_version = "0.110.0"
+
+[author]
+  name = "Seu Nome"
+  homepage = "https://seudominio.com"
